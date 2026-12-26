@@ -15,7 +15,7 @@ A simple Arduino Uno circuit that lights up 3 LEDs in sync while playing "Jingle
 - Buzzer: Pin 10
 
 ## Demo
-- Photo:
+- Photos:
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/87a1a722-e5e0-4798-8698-07ef79568f2d" />
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/5a03542a-9591-4a0c-a550-7de6cd886585" />
 
